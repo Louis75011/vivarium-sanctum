@@ -76,6 +76,13 @@ try {
     const { page, errors } = await openPage(browser, url, { guides: true });
     await wait(page, 500);
     ok('écran titre', await sceneName(page) === 'titre');
+    ok('bouton « Salle de jeux » sur l’écran titre', await state(page, () => Game.top.items.some((i) => i.label === 'Salle de jeux')));
+    await state(page, () => { Game.top.items.find((i) => i.label === 'Salle de jeux').fn(); });
+    await wait(page, 400);
+    ok('il demande confirmation avant de quitter vers la salle de jeux', await page.evaluate(() => /Quitter le jeu pour revenir à la salle de jeux/.test(document.body.innerText)));
+    ok('l’avertissement de partie en cours est affiché', await page.evaluate(() => /sanctuaires/.test(document.body.innerText)));
+    await key(page, 'Escape'); await wait(page, 300);
+    ok('« Rester » referme la fenêtre sans quitter', await page.evaluate(() => !/Quitter le jeu pour revenir/.test(document.body.innerText)) && await sceneName(page) === 'titre');
     await key(page, 'Enter'); await wait(page, 250);
     for (let i = 0; i < 8; i++) await key(page, 'Enter');
     await wait(page, 300);
