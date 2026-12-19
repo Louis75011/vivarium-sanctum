@@ -1,0 +1,16 @@
+{
+  "name": "Vivarium Sanctum : Silva Mirabilis",
+  "short_name": "Vivarium",
+  "description": "Jeu de fan : exploration en plateformes, monstres à capturer, combats à trois contre trois.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0b120c",
+  "theme_color": "#0f1a10",
+  "lang": "fr",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

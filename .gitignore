@@ -1,0 +1,8 @@
+node_modules/
+.vercel/
+.DS_Store
+*.log
+outils/captures/
+outils/debug_*.mjs
+.tmp/
+.claude/
