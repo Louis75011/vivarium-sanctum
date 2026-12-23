@@ -1,0 +1,18 @@
+{
+  "depot": "vivarium-sanctum",
+  "titre": "Vivarium Sanctum : Silva Mirabilis",
+  "simili": "Simili de Monster Sanctuary, en plateformes à explorer façon metroidvania",
+  "url": "https://vivarium-sanctum.vercel.app",
+  "version": "1.0.2",
+  "versionDans": [
+    "js/extras.js",
+    "sw.js"
+  ],
+  "communs": [
+    "js/socle.js",
+    "js/intro.js",
+    "js/tactile.js"
+  ],
+  "compilation": false,
+  "devise": "Omnis creatura Dei bona"
+}

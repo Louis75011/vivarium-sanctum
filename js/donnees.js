@@ -422,6 +422,6 @@ const TEXTES = {
     fin: [
         'La lumière des six ailes retombe doucement. La Gardienne se penche, lasse et apaisée : l’accablement s’en va comme la brume au soleil.',
         'Les cinq gardiens se réveillent, les chemins se rouvrent, les bêtes retrouvent leur paix. Du Bois Vert au Sommet du Ciel, les cloches du Vivarium sonnent à toute volée.',
-        'L’abbé Benoît vous attendait à la porte : « Toute créature de Dieu est bonne, mon enfant, il suffit de la comprendre. Le bestiaire reste à compléter : la forêt est à vous. »'
+        'L’abbé Benoît vous attendait à la porte : « Omnis creatura Dei bona : toute créature de Dieu est bonne, mon enfant, il suffit de la comprendre. Le bestiaire reste à compléter : la forêt est à vous. »'
     ]
 };

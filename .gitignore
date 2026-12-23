@@ -6,3 +6,4 @@ outils/captures/
 outils/debug_*.mjs
 .tmp/
 .claude/
+*.tmp

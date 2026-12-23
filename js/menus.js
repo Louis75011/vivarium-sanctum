@@ -19,7 +19,7 @@ function TitleScene() {
         S.items.push({ label: saved ? 'Nouvelle partie' : 'Commencer', fn: () => { if (saved) { Salle.confirm('Effacer la partie en cours et recommencer ?').then(ok => { if (ok) Story.newGame(); }); } else Story.newGame(); } });
         S.items.push({ label: 'Réglages', fn: () => Salle.open() });
         if (saved) S.items.push({ label: 'Bestiaire', fn: () => Game.push(BestiaryScene()) });
-        S.items.push({ label: 'Salle de jeux', sub: 'retour au portail', fn: () => Salle.goPortal() });
+        S.items.push({ label: 'Salle de jeux', fn: () => Salle.goPortal() });
         S.i = 0;
     }
     S.enter = function () { build(); audio.music('titre'); };

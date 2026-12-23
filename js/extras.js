@@ -2,7 +2,7 @@
 
 /* Pause menu of the hall, touch controls, canvas sizing, service worker, version and main loop. */
 
-const GAME_VERSION = '1.0.1';
+const GAME_VERSION = '1.0.2';
 
 const canvas = document.getElementById('jeu');
 const ctx2d = canvas.getContext('2d');
@@ -35,6 +35,7 @@ let titleScene = null;
 loadGame();
 
 Salle.init({
+        rotation: true,
     id: 'vivarium-sanctum',
     music: true,
     sfx: true,
