@@ -3,14 +3,14 @@
  * Local shell cached at install, the page asked from the network first (new version as soon as it exists), the rest served from the cache.
  * To force an update, change VERSION.
  */
-const VERSION = 'v1.1.0';
+const VERSION = 'v1.2.0';
 const CACHE = `vivarium-sanctum-${VERSION}`;
 const SHELL = [
   './',
   'index.html',
   'css/style.css',
   'js/intro.js',
-  'js/socle.js',
+  'js/bande.js', 'js/affiche.js', 'img/bande/2.jpg', 'img/bande/3.jpg', 'img/bande/4.jpg', 'img/bande/5.jpg', 'img/bande/6.jpg', 'img/bande/7.jpg', 'js/socle.js',
   'js/tactile.js',
   'js/donnees.js',
   'js/moteur.js',
