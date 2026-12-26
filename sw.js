@@ -3,7 +3,7 @@
  * Local shell cached at install, the page asked from the network first (new version as soon as it exists), the rest served from the cache.
  * To force an update, change VERSION.
  */
-const VERSION = 'v1.0.2';
+const VERSION = 'v1.1.0';
 const CACHE = `vivarium-sanctum-${VERSION}`;
 const SHELL = [
   './',
